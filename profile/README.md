@@ -1,4 +1,4 @@
-A reverse proxy, a load generator, and the Zig protocol libraries they are built on.
+A reverse proxy, a load generator, and the Zig libraries they are built on.
 
 ### [zoxy](https://github.com/zoxy-io/zoxy)
 
@@ -35,6 +35,7 @@ brew install zoxy-io/tap/zrk
 
 | | | Used by |
 |---|---|---|
+| [zev](https://github.com/zoxy-io/zev) | Single-threaded event loop (io_uring, kqueue), zero-allocation after init, with a deterministic simulator for tests | zoxy |
 | [hparse](https://github.com/zoxy-io/hparse) | Streaming SIMD HTTP parser, zero-allocation | zoxy, zurl |
 | [hpack](https://github.com/zoxy-io/hpack) | HPACK (RFC 7541) header compression for HTTP/2, and the primitives HTTP/3 borrows | h2, h3 |
 | [h2](https://github.com/zoxy-io/h2) | HTTP/2 frame codec and field validation, zero-allocation | zoxy, zrk |
